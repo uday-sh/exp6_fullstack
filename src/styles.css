@@ -1,0 +1,276 @@
+:root {
+  color: #172026;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  background: #f4f1ea;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.page-shell {
+  min-height: 100vh;
+  padding: 28px;
+  background:
+    linear-gradient(135deg, rgba(35, 95, 90, 0.08), rgba(191, 98, 59, 0.08)),
+    #f4f1ea;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  min-height: calc(100vh - 56px);
+  border: 1px solid #dfd4c7;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fffaf4;
+  box-shadow: 0 22px 70px rgba(44, 38, 31, 0.12);
+}
+
+.side-panel {
+  background: #1f4f55;
+  color: #fffaf4;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 28px;
+}
+
+.lab-badge {
+  align-self: flex-start;
+  border: 1px solid rgba(255, 250, 244, 0.42);
+  border-radius: 8px;
+  font-weight: 800;
+  padding: 8px 10px;
+}
+
+.side-panel h1 {
+  font-size: 2.35rem;
+  line-height: 1.02;
+  margin: 0;
+}
+
+.tab-list {
+  display: grid;
+  gap: 8px;
+}
+
+.tab-list button {
+  background: rgba(255, 250, 244, 0.12);
+  border: 1px solid rgba(255, 250, 244, 0.18);
+  border-radius: 8px;
+  color: #fffaf4;
+  cursor: pointer;
+  padding: 12px 14px;
+  text-align: left;
+}
+
+.tab-list button.active {
+  background: #fffaf4;
+  color: #1f4f55;
+  font-weight: 800;
+}
+
+.progress-panel,
+.notice {
+  background: rgba(255, 250, 244, 0.12);
+  border: 1px solid rgba(255, 250, 244, 0.18);
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.progress-panel {
+  display: grid;
+  gap: 8px;
+}
+
+.progress-panel strong {
+  font-size: 1.6rem;
+}
+
+.meter {
+  background: rgba(255, 250, 244, 0.2);
+  border-radius: 999px;
+  height: 9px;
+  overflow: hidden;
+}
+
+.meter span {
+  background: #e7aa61;
+  display: block;
+  height: 100%;
+  transition: width 180ms ease;
+}
+
+.main-panel {
+  padding: 28px;
+}
+
+.view-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: minmax(0, 1.3fr) minmax(280px, 0.7fr);
+}
+
+.form-card,
+.preview-card,
+.saved-list,
+.validation-card {
+  background: #ffffff;
+  border: 1px solid #e5dccf;
+  border-radius: 8px;
+  box-shadow: 0 14px 34px rgba(44, 38, 31, 0.08);
+  padding: 22px;
+}
+
+.field-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+label {
+  color: #27343b;
+  display: grid;
+  font-weight: 700;
+  gap: 7px;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid #cfc3b4;
+  border-radius: 8px;
+  color: #172026;
+  min-width: 0;
+  padding: 12px 13px;
+}
+
+textarea {
+  min-height: 118px;
+  resize: vertical;
+}
+
+.wide-field {
+  grid-column: 1 / -1;
+}
+
+.primary-action {
+  background: #bd613a;
+  border: 0;
+  border-radius: 8px;
+  color: #fffaf4;
+  cursor: pointer;
+  font-weight: 800;
+  margin-top: 18px;
+  padding: 12px 16px;
+}
+
+.preview-card h2,
+.saved-list h2,
+.validation-card h2 {
+  font-size: 1.25rem;
+  margin: 0 0 16px;
+}
+
+dl {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+
+dl div {
+  border-bottom: 1px solid #eee6dc;
+  display: grid;
+  gap: 3px;
+  padding-bottom: 10px;
+}
+
+dt {
+  color: #6a746d;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.saved-list {
+  grid-column: 1 / -1;
+}
+
+.saved-list p {
+  color: #68746d;
+  margin: 0;
+}
+
+.entry-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.entry-card {
+  border: 1px solid #e5dccf;
+  border-left: 5px solid #1f7770;
+  border-radius: 8px;
+  display: grid;
+  gap: 5px;
+  padding: 14px;
+}
+
+.entry-card span,
+.entry-card small {
+  color: #66716a;
+  overflow-wrap: anywhere;
+}
+
+.validation-card {
+  display: grid;
+  gap: 16px;
+  max-width: 620px;
+}
+
+.validation-card .primary-action {
+  justify-self: start;
+  margin-top: 0;
+}
+
+.form-text {
+  color: #6a746d;
+}
+
+@media (max-width: 900px) {
+  .page-shell {
+    padding: 14px;
+  }
+
+  .workspace,
+  .view-grid,
+  .field-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .workspace {
+    min-height: auto;
+  }
+
+  .side-panel h1 {
+    font-size: 2rem;
+  }
+}
